@@ -1,0 +1,39 @@
+{
+  "name": "zhixu-teacher-desk",
+  "version": "1.0.1",
+  "dependencies": {
+    "lucide-react": "1.31.0",
+    "mammoth": "1.13.1",
+    "papaparse": "5.7.2",
+    "pdfjs-dist": "5.4.624",
+    "pptxgenjs": "4.0.1",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "read-excel-file": "5.8.8",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.19",
+    "@types/papaparse": "5.5.3",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.2",
+    "tsx": "4.22.1",
+    "typescript": "5.9.3",
+    "vite": "8.0.13"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "vite preview",
+    "test": "node --import tsx --test tests/*.test.mjs",
+    "check": "tsc --noEmit && npm test",
+    "check:updates": "node scripts/check-updates.mjs"
+  }
+}

@@ -1,0 +1,116 @@
+.zx-class {
+  min-width:0;
+  --zc-ink:#212e49;
+  --zc-muted:#60718b;
+  --zc-line:#e5eaf2;
+  --zc-blue:#3769ed;
+}
+.zx-class .panel { min-width:0 }
+.zc-row,.zc-tools,.zc-foot,.zc-person,.zc-pre label {
+  display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+}
+.zc-row { justify-content:space-between }
+.zc-heading { margin-bottom:22px; gap:16px }
+.zc-heading .muted { margin-top:6px }
+.zc-pre { margin-bottom:16px; font-size:.9rem }
+.zc-pre input[type=checkbox] { width:16px; height:16px; margin:0; accent-color:var(--zc-blue) }
+.zc-pre label { cursor:pointer; gap:7px }
+.zc-scroll { overflow:auto; max-width:100% }
+.zx-class table { width:100%; font-size:.92rem; border-spacing:0; border-collapse:separate }
+.zx-class .zc-week { table-layout:fixed; min-width:650px; border-spacing:7px 6px }
+.zc-week.all { min-width:840px }
+.zc-week th { font-weight:550; font-size:.89rem; text-align:center; color:#46526b }
+.zc-week th:first-child { width:90px }
+.zc-week thead th { padding:9px 0; border-radius:9px; background:#f7f9fc }
+.zc-week thead th.today { color:var(--zc-blue); background:#ebf1ff }
+.zc-week td { padding:0 }
+.zc-week tbody tr:nth-child(5)>* { border-top:1px dashed #dbe2ed; padding-top:8px }
+.zc-week button {
+  height:64px; padding:4px; font-size:.97rem; display:block; white-space:nowrap; overflow:hidden;
+  text-overflow:ellipsis; width:100%; font-weight:600; border:1px solid transparent; border-radius:9px;
+  line-height:1.4; text-align:center;
+}
+.zc-week button:not(:disabled):hover,.zc-week button:focus-visible { border-color:currentColor; cursor:pointer }
+.zc-week button:disabled { opacity:1; cursor:default }
+.zc-week small { display:block; font-weight:400; font-size:.78rem; margin-top:4px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis }
+.zc-week th small {color:var(--zc-muted)}
+.zc-week button.empty { color:#94a3b9; background:#fbfcfe; border:1px dashed #e2e8f1; display:grid; place-items:center }
+.zc-week button.empty:hover:not(:disabled) { color:var(--zc-blue); background:#f4f7ff }
+.zc-week button.empty:disabled svg {visibility:hidden}
+.zc-color-0 { background:#e9f1ff; color:#2d5bb8 }
+.zc-color-1 { background:#fff1e4; color:#a35711 }
+.zc-color-2 { background:#e5f7f1; color:#127261 }
+.zc-color-3 { background:#f0ecff; color:#6550b9 }
+.zc-color-4 { background:#e4f5fb; color:#18708f }
+.zc-color-5 { background:#ffedf2; color:#a9496a }
+.zc-search {position:relative; max-width:100%; width:280px}
+.zc-search svg {position:absolute; top:50%; transform:translateY(-50%); left:12px; color:var(--zc-muted); pointer-events:none}
+.zc-search input[type=search] {width:100%; padding-left:38px}
+.zc-roster { min-width:660px; text-align:left }
+.zc-roster th,.zc-roster td { padding:12px 16px; text-align:left; font-size:.93rem }
+.zc-roster th { background:#f6f8fc; color:var(--zc-muted); font-size:.88rem; font-weight:500 }
+.zc-roster th:first-child { border-radius:9px 0 0 9px }
+.zc-roster th:last-child { border-radius:0 9px 9px 0 }
+.zc-roster td { border-bottom:1px solid #edf0f5; color:#3c4b67; max-width:240px; overflow-wrap:anywhere; white-space:pre-wrap }
+.zc-roster td:last-child,.zc-roster th:last-child { width:110px; text-align:center }
+.zc-roster tr:hover { background:#f9fbff }
+.zc-person { flex-wrap:nowrap; font-weight:500; color:var(--zc-ink) }
+.zc-person b { width:32px; height:32px; font-size:.9rem; border-radius:50%; display:grid; place-items:center; flex-shrink:0; font-weight:550 }
+.zc-icon {
+  display:inline-grid; place-items:center; height:32px; width:32px; color:var(--zc-muted);
+  background:none; border:0; padding:0; border-radius:7px; vertical-align:middle; cursor:pointer;
+}
+.zc-icon:not(:disabled):hover { background:#ebf2ff; color:var(--zc-blue) }
+.zc-icon.delete:hover { background:#ffebed; color:#be3939 }
+.zc-icon:disabled { opacity:.4; cursor:default }
+.zc-bottom { margin-top:16px; font-size:.9rem }
+.zx-class .zc-blank { padding:56px 8px; text-align:center }
+
+.zc-dialog {
+  box-sizing:border-box; margin:auto; border:0; background:white; color:var(--zc-ink); border-radius:18px;
+  box-shadow:0 20px 60px #1b35532e; padding:24px; width:min(470px,94vw); max-height:92dvh; overflow:auto;
+}
+.zc-dialog.wide { width:min(720px,94vw) }
+.zc-dialog::backdrop { background:#19254661; backdrop-filter:blur(2px) }
+.zc-dialog[open],.zc-dialog form { display:flex; flex-direction:column; gap:16px }
+.zc-dialog[open]>* { flex-shrink:0 }
+.zc-dialog p { line-height:1.65; font-size:.92rem; overflow-wrap:anywhere }
+.zc-dialog .zc-warn,.zc-dialog [role=alert] { color:#b63535; font-size:.9rem }
+.zc-dialog .field { min-width:0; font-size:.92rem }
+.zc-dialog input,.zc-dialog textarea,.zc-dialog select { min-width:0; width:100%; max-width:100% }
+.zc-dialog input[hidden] { display:none }
+.zc-dialog textarea { resize:vertical }
+.zc-half { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px }
+.zc-foot { justify-content:flex-end; padding-top:4px }
+.zc-foot .danger:not(:last-child) { margin-right:auto }
+.zc-rule {
+  display:grid; grid-template-columns:1.2fr 1fr 1fr 76px 32px; font-size:.9rem;
+  gap:10px; align-items:center; color:var(--zc-muted)
+}
+.zc-rule input {padding:7px 9px}
+.zc-rules { min-height:0; max-height:46dvh; display:grid; gap:8px; overflow:auto; margin-top:-8px; padding:2px }
+.zc-upload {
+  border:1px dashed #afc4fe; padding:20px 8px; color:#2c59ca; background:#f6f9ff;
+  display:flex; align-items:center; justify-content:center; font-size:.92rem;
+  gap:10px; border-radius:11px; cursor:pointer; overflow-wrap:anywhere;
+}
+.zc-upload:hover {background:#ecf3ff}
+.zc-preview { max-height:210px; margin-top:-5px }
+.zc-preview .zc-roster {min-width:530px}
+.zc-preview th,.zc-preview td {padding:8px; font-size:.88rem}
+.zc-preview thead { position:sticky; top:0 }
+@media (max-width:760px){
+  .zc-heading { gap:14px }
+  .zc-tools {gap:6px}
+  .zc-heading .btn {font-size:.88rem; padding-inline:10px}
+  .zx-class .panel {padding:15px}
+  .zc-scroll .zc-week {margin-left:-5px}
+  .zc-search {width:100%}
+  .zc-dialog {padding:18px}
+  .zc-rule {grid-template-columns:1fr 1fr 1fr 52px 24px; gap:4px; font-size:.81rem}
+  .zc-rule input {padding:6px 3px; font-size:.87rem}
+  .zc-rule .zc-icon {width:24px}
+  .zc-half {gap:12px}
+  .zc-dialog .zc-foot .btn {padding-inline:10px}
+  .zc-week th:first-child {position:sticky; left:0; z-index:1; background:white}
+}

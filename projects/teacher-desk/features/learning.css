@@ -1,0 +1,83 @@
+.learn{--lt:#3769ed;--ld:#e7ecf4;overflow-wrap:anywhere}
+.learn .learn-heading,.learn .learn-line,.learn .learn-bar,.learn .learn-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.learn .learn-heading,.learn .learn-bar{justify-content:space-between}
+.learn .learn-heading{margin-bottom:24px;gap:16px}
+.learn .learn-heading p,.learn .learn-top p{font-size:15px;line-height:1.65;margin-top:7px}
+.learn .learn-grid{display:grid;grid-template-columns:minmax(305px,30%) minmax(0,1fr);gap:20px;align-items:start}
+.learn .learn-grid>*{min-width:0}
+.learn .learn-form{display:flex;flex-direction:column;gap:18px}
+.learn .learn-form>.btn.primary{min-height:44px}
+.learn .learn-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.learn select,.learn input,.learn textarea{width:100%;min-width:0;font-weight:400}
+.learn textarea{resize:vertical;line-height:1.6}
+.learn .learn-loading{animation:learn-spin 1s linear infinite}
+@keyframes learn-spin{to{transform:rotate(1turn)}}
+.learn .learn-actions{gap:8px}
+.learn .learn-end{justify-content:flex-end}
+.learn .learn-fine,.learn .learn-error,.learn .learn-note{font-size:14px;line-height:1.65}
+.learn .learn-note{background:#f4f7fd;color:#486180;padding:14px;border-radius:10px}
+.learn .learn-note>.learn-actions{margin-top:8px}
+.learn .learn-error{background:#fff4ef;color:#ad3c2d;padding:12px 14px;border-radius:10px}
+.learn .learn-tag{padding:4px 9px;border-radius:6px;line-height:1.45;font-size:13px;color:#365ec7;background:#edf3ff;white-space:nowrap}
+.learn .learn-tag.done{background:#e7f8f2;color:#14755f}
+.learn .learn-tag.todo{background:#fff5e8;color:#9c5617}
+.learn .learn-preview{scroll-margin-top:95px}
+.learn .learn-preview[aria-busy=true]{opacity:.7}
+.learn .learn-preview :is(.learn-top,.learn-variants) > .learn-line{margin-bottom:6px}
+.learn .learn-top+.learn-bar,.learn .learn-variants>.learn-bar{margin:18px 0 0;padding-bottom:16px;border-bottom:1px solid var(--ld)}
+.learn .learn-tabs{display:flex;gap:3px;background:#f0f3f8;border-radius:10px;padding:4px}
+.learn .learn-tabs button{display:flex;align-items:center;gap:6px;border-radius:7px;padding:8px 12px;background:none;border:0;font-size:14px;font-weight:500;color:#54637a}
+.learn .learn-tabs button.active{background:white;color:var(--lt);box-shadow:0 1px 4px #172d6615}
+.learn .learn-tabs svg,.learn .learn-cards svg{height:17px;width:17px;flex-shrink:0}
+.learn .learn-steps section,.learn .learn-questions section{padding:20px 0;border-bottom:1px solid var(--ld)}
+.learn :is(.learn-steps,.learn-questions) section:last-child{border-bottom:0;padding-bottom:0}
+.learn .learn-preview section p,.learn .learn-prompt,.learn .learn-answer-grid p,.learn .learn-reason p{white-space:pre-wrap;color:#42516a;line-height:1.8;font-size:16px}
+.learn .learn-preview section h3,.learn .learn-reason h3{margin:0 0 7px}
+.learn .learn-cards{display:grid;gap:14px;margin-top:18px}
+.learn .learn-cards section{padding:19px 20px;background:#f1f6ff;border-radius:12px}
+.learn .learn-cards section:nth-child(even){background:#edf9f6}
+.learn .learn-cards h3{display:flex;align-items:center;gap:6px;color:#315cc7}
+.learn .learn-cards section:nth-child(even) h3{color:#137364}
+.learn .learn-answers{margin-top:12px;background:#f5f8fd;border-radius:10px;padding:12px 16px}
+.learn .learn-answers b{font-size:15px;color:#345bad;font-weight:600}
+.learn .learn-preview section .learn-answers p{font-size:15px;margin-top:4px}
+.learn .learn-mistakes{grid-template-columns:minmax(320px,32%) minmax(0,1fr)}
+.learn .learn-search{padding:0;overflow:hidden}
+.learn .learn-filter{padding:18px;display:grid;gap:10px}
+.learn .learn-searchbox{position:relative}
+.learn .learn-searchbox svg{position:absolute;top:50%;transform:translateY(-50%);left:12px;width:17px;height:17px;color:#687994;pointer-events:none}
+.learn .learn-searchbox input{padding-left:37px}
+.learn .learn-filter :is(select,input){font-size:14px}
+.learn .learn-list{max-height:55vh;overflow:auto;border-top:1px solid var(--ld)}
+.learn .learn-list>button{display:grid;gap:9px;background:none;width:100%;text-align:left;border:0;border-bottom:1px solid var(--ld);padding:17px 20px;font-size:15px;color:inherit}
+.learn .learn-list>button:last-child{border-bottom:0}
+.learn .learn-list .muted{font-size:13px}
+.learn .learn-list>p{padding:24px 12px;text-align:center}
+.learn .learn-list>button:hover{background:#f8faff}
+.learn .learn-list>button.chosen{background:#f1f6ff;box-shadow:inset 3px 0 0 var(--lt)}
+.learn .learn-list .chosen strong{color:#315cc9}
+.learn .learn-summary{line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:#46546a}
+.learn .learn-attribution{margin-top:9px;font-size:14px}
+.learn .learn-prompt{margin:20px 0;color:#21334d}
+.learn .learn-answer-grid>div{padding:14px;border-radius:12px;background:#fff4f1}
+.learn .learn-answer-grid>div:nth-child(2){background:#ebf8f3}
+.learn .learn-answer-grid h3{color:#af4930;font-size:14px;margin-bottom:5px}
+.learn .learn-answer-grid>div:nth-child(2) h3{color:#148064}
+.learn .learn-reason{padding:20px 0}
+.learn .learn-preview :is(.learn-fine,.learn-error,.learn-note){margin-top:12px}
+.learn .learn-variants{margin-top:22px;padding-top:22px;border-top:1px solid var(--ld)}
+.learn .learn-empty{display:flex;align-items:center;justify-content:center;gap:15px;flex-direction:column;text-align:center;min-height:300px}
+.learn .learn-empty>svg{color:var(--lt);height:38px;width:38px}
+.learn .learn-dialog{border:0;background:white;color:inherit;box-shadow:0 22px 70px #19264d22;border-radius:16px;padding:24px;max-width:min(600px,calc(100vw - 30px));width:100%;margin:auto;max-height:88dvh;overflow:auto}
+.learn .learn-dialog::backdrop{background:#0d1d3b55}
+@media(max-width:1050px){
+  .learn .learn-grid{grid-template-columns:minmax(0,1fr)}
+  .learn .learn-list{max-height:250px}
+}
+@media(max-width:560px){
+  .learn .learn-heading{margin-bottom:18px}
+  .learn .learn-form.panel,.learn .learn-preview,.learn .learn-dialog{padding:16px}
+  .learn .learn-dialog .learn-pair{grid-template-columns:minmax(0,1fr)}
+  .learn .learn-preview .btn.small{font-size:13px;padding-inline:9px}
+  .learn .learn-preview .learn-actions{gap:6px}
+}

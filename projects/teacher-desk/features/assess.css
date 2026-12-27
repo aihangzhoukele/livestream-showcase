@@ -1,0 +1,52 @@
+.assess { --as-color:#315fd5; overflow-wrap:anywhere }
+.assess .as-heading { margin:0 0 24px }
+.assess .as-heading p { margin-top:7px; line-height:1.65; font-size:15px }
+.assess .as-grid { display:grid; grid-template-columns:minmax(0,1.07fr) minmax(0,1fr); gap:20px; align-items:start }
+.assess .as-stack { display:flex; flex-direction:column; gap:18px; min-width:0 }
+.assess .as-stack>header, .assess .as-write>header, .assess .as-actions { display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap }
+.assess .as-actions { justify-content:flex-start }
+.assess .as-stack>.as-actions .btn.primary { flex:1 }
+.assess .as-pair { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:16px }
+.assess .as-write { display:grid; gap:8px; font-size:15px; font-weight:500 }
+.assess .as-note { color:#65738a; font-size:14px; font-weight:400; line-height:1.65 }
+.assess textarea { resize:vertical; line-height:1.65; font-weight:400; min-height:72px; max-width:100% }
+.assess .as-link { color:var(--as-color); background:none; border:none; padding:3px 0; align-self:flex-start; text-align:left; font-size:14px }
+.assess .as-link:hover { text-decoration:underline; text-underline-offset:4px }
+.assess .as-error { color:#ae3627; background:#fff4ef; border-radius:9px; padding:11px 15px; font-size:14px; line-height:1.6 }
+.assess .as-empty { min-height:295px; padding:36px 14px; display:flex; align-items:center; justify-content:center; gap:10px; flex-direction:column; text-align:center }
+.assess .as-empty span { display:grid; width:70px; height:70px; place-content:center; border-radius:50%; background:#f0f5ff; color:#487af1; margin-bottom:6px }
+.assess .as-empty span svg { width:32px; height:32px; stroke-width:1.6 }
+.assess .as-empty p { max-width:260px; color:#63728c; font-size:15px; line-height:1.7 }
+.assess .as-modes,.assess .as-picks { display:flex; gap:8px; flex-wrap:wrap }
+.assess .as-modes { padding:4px; border-radius:11px; background:#e8edf5; width:fit-content; margin-bottom:18px }
+.assess .as-modes button,.assess .as-picks button { padding:8px 16px; display:flex; gap:6px; align-items:center; border:none; background:transparent; border-radius:8px; color:#526079; font-size:15px; font-weight:500 }
+.assess .as-modes button[aria-pressed=true] { background:white; color:var(--as-color); box-shadow:0 1px 3px #13264515 }
+.assess .as-picks button { font-size:14px; padding:7px 10px; border:1px solid #dae1ef }
+.assess .as-picks button[aria-pressed=true] { color:var(--as-color); background:#eef4ff; border-color:#cfdeff }
+.assess article { border-top:1px solid #e8edf4; padding-top:16px }
+.assess article p { line-height:1.7; margin:8px 0 0; font-size:15px; color:#4d5c72; white-space:pre-wrap }
+.assess article .as-advice { background:#f1f6ff; color:#3158a3; padding:10px 14px; border-radius:10px }
+.assess .as-stats { display:grid; grid-template-columns:repeat(3,1fr); padding:15px 8px; border-radius:12px; background:#f3f7ff; font-size:14px; color:#64728c; text-align:center }
+.assess .as-stats strong { display:block; font-size:22px; font-weight:600; margin-top:5px; color:#263f75 }
+.assess .as-table { max-height:410px; overflow:auto }
+.assess .as-table table { border-collapse:collapse; text-align:left; font-size:15px; width:100% }
+.assess .as-table :is(th,td) { padding:13px 8px; vertical-align:top; border-bottom:1px solid #ebeff6; text-align:left }
+.assess .as-table th { color:#65738a; font-size:14px; font-weight:500; white-space:nowrap }
+.assess .as-table td:first-child { min-width:5em }
+.assess .as-table td span { color:#16826a }
+.assess .as-table summary { color:var(--as-color); cursor:pointer }
+.assess .as-table details p { font-size:14px; margin-top:8px; line-height:1.5 }
+.assess .as-check { display:flex; gap:9px; align-items:center; font-size:15px }
+.assess .as-check input { width:17px; height:17px; accent-color:var(--as-color) }
+.assess .as-spin { animation:as-spin 1s linear infinite }
+@keyframes as-spin { to { transform:rotate(360deg) } }
+@media(max-width:1050px) {
+  .assess .as-grid { grid-template-columns:minmax(0,1fr) }
+  .assess .as-empty { min-height:170px; padding:18px 8px }
+}
+@media(max-width:570px) {
+  .assess .as-stack { padding:17px }
+  .assess .as-grid { gap:14px }
+  .assess .as-heading { margin-bottom:18px }
+  .assess .as-modes button { padding:7px 11px }
+}

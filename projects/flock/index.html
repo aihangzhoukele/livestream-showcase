@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#62ccfb">
+  <title>咩咩牧场 · 三张消除</title>
+  <link rel="stylesheet" href="game.css">
+</head>
+<body>
+  <main id="game" aria-label="咩咩牧场，三张消除">
+    <div class="meadow" aria-hidden="true"></div>
+    <div id="drift" aria-hidden="true"></div>
+    <h1 id="brand" aria-label="咩咩牧场"></h1>
+    <nav class="top" aria-label="游戏选项">
+      <button class="round" id="volume" title="音效" aria-label="音效" aria-pressed="true"></button>
+      <button class="round" id="help" title="玩法说明" aria-label="玩法说明"></button>
+      <button class="round" id="pause" title="暂停与设置" aria-label="暂停与设置"></button>
+    </nav>
+    <section class="play" aria-label="游戏区">
+      <div class="hud">
+        <div class="hanging">
+          <i class="rope"></i><i class="rope"></i>
+          <button class="sign plank" id="level" title="选择关卡" aria-label="选择关卡">
+            <span id="levelNo"></span><i></i><span id="levelName"></span>
+            <svg viewBox="0 0 22 16" aria-hidden="true"><path d="M4 4l7 7 7-7" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none"/></svg>
+          </button>
+          <div class="sprout" aria-hidden="true"></div>
+        </div>
+        <div class="progress" role="progressbar" aria-label="归队小羊" aria-valuemin="0">
+          <i id="fill"></i><strong id="count"></strong><span id="lamb" aria-hidden="true"></span>
+        </div>
+      </div>
+      <div id="board" aria-label="牧场牌堆" role="group"></div>
+      <div class="rack plank" aria-label="七格收集槽" role="group">
+        <div id="slots"></div>
+        <span class="flowers" aria-hidden="true"></span>
+      </div>
+      <nav id="tools" aria-label="道具">
+        <button id="undo" class="prop" title="撤回上一步 (Z)"><span class="prop-icon"></span>撤回<b></b></button>
+        <button id="shuffle" class="prop" title="重新排列剩下的牌 (S)"><span class="prop-icon"></span>洗牌<b></b></button>
+        <button id="hint" class="prop" title="提示可选的牌 (H)"><span class="prop-icon"></span>提示<b></b></button>
+      </nav>
+    </section>
+    <div id="speech" hidden></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <div id="fx" aria-hidden="true"></div>
+    <dialog id="dialog" aria-labelledby="dialogTitle"><div id="paper"></div></dialog>
+    <noscript>打开浏览器的 JavaScript 功能后即可游玩。</noscript>
+  </main>
+  <script src="assets/icons.js"></script>
+  <script src="assets/ornaments.js"></script>
+  <script src="engine.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
