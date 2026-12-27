@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>公众号写作 · 离线工具</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ed;color:#183834;font:16px/1.65 system-ui,sans-serif}
+main{max-width:1120px;margin:auto;padding:4vh 5vw}header,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding-bottom:17px;border-bottom:1px solid #b9ccbf;color:#375e52}header span{font-size:14px}
+h1{font-size:clamp(30px,4.4vw,48px);letter-spacing:.03em;margin:26px 0 0}p{margin:8px 0 22px}
+section{display:grid;grid-template-columns:1fr 1fr;gap:32px}article{min-width:0}
+textarea,output{display:block;width:100%;min-height:300px;padding:20px;font:inherit;overflow-wrap:anywhere;border-radius:10px;border:1px solid #aec2b9;background:#fffefa;color:inherit}
+textarea{resize:vertical}label,h2{display:block;font-size:17px;margin:4px 0 12px;font-weight:650}
+nav{margin-top:14px;justify-content:flex-start}button{border:1px solid #527068;border-radius:6px;background:transparent;color:#234b41;padding:9px 16px;font:inherit;cursor:pointer}
+button:first-child{background:#10604f;color:white;border-color:#10604f}button:hover{box-shadow:0 2px 6px #14564630}
+output{white-space:pre-wrap;background:#e2eee6;border-color:#d5e4dc}
+aside,footer{font-size:14px;margin:20px 0;color:#49675d}footer{border-top:1px solid #b9ccbf;padding-top:14px}
+@media(max-width:760px){section{grid-template-columns:1fr}textarea,output{min-height:190px}}
+</style></head><body><main>
+<header><b>AI杭州可乐</b><span>本地工具　/　离线规则</span></header>
+<h1>公众号写作</h1><p>将标题和素材分成摘要、正文段落与发稿前提示。</p>
+<section><article><label for="input">输入材料</label>
+<textarea id="input" spellcheck="false" autocomplete="off">一周观察手记
+第一天，窗边的豆苗刚刚发芽。
+第七天，两片新叶展开了。</textarea>
+<nav><button id="go">整理</button><button id="demo">恢复示例</button><button id="clear">清空</button></nav>
+<aside>首行写标题，后续每行写一段正文素材。</aside></article>
+<article><h2>整理结果</h2><output id="output" aria-live="polite"></output><aside>摘要截取正文开头，不核实事实，不连接公众号后台。</aside></article></section>
+<footer>使用虚构示例。页面不调用在线服务，不主动保存输入。</footer></main>
+<script src="rule.js"></script><script src="view.js"></script></body></html>

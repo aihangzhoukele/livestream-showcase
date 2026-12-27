@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'">
+  <title>直播提词器 · 仅本页暂存</title>
+  <link rel="stylesheet" href="screen.css">
+  <script defer src="samples.js"></script><script defer src="script.js"></script>
+</head>
+<body>
+<header>
+  <div class="identity">
+    
+    <b>AI杭州可乐 · 仅本页</b>
+  </div>
+  <label class="select script" title="切换稿件">
+    <span id="scriptTitle"></span><i data-icon="down"></i>
+    <select id="library" aria-label="切换稿件"></select>
+  </label>
+  <span class="spacer"></span>
+  <button id="mirror" class="flat" aria-label="水平镜像" title="水平镜像 (M)" aria-pressed="false"><i data-icon="mirror"></i><span>镜像</span></button>
+  <button id="focus" class="flat" aria-label="专注模式" title="专注模式 (F)" aria-pressed="false"><i data-icon="focus"></i><span>专注</span></button>
+  <div class="divider"></div>
+  <button id="edit" title="编辑稿件"><i data-icon="edit"></i>编辑稿件</button>
+  <button id="new" class="light" title="新建稿件"><i data-icon="plus"></i>新建</button>
+</header>
+<main>
+  <div class="band"></div>
+  <div id="page" tabindex="0" aria-label="提词正文">
+    <article id="words"></article>
+  </div>
+  <div class="marks" aria-hidden="true"></div>
+  <button id="exit" title="退出专注模式 (Esc)"><i data-icon="exit"></i>退出专注</button>
+</main>
+<footer>
+  <div id="timeline">
+    <label class="select chapter">
+      <i data-icon="chapter"></i><span id="jumpTitle">开场</span><i data-icon="down"></i>
+      <select id="jump" aria-label="跳到段落"></select>
+    </label>
+    <div id="track">
+      <div id="points"></div>
+      <input type="range" min="0" max="1000" value="0" id="seek" aria-label="阅读进度">
+    </div>
+    <output id="num">0%</output>
+    <span class="remain"><span>预计剩余</span> <output id="time">00:00</output></span>
+  </div>
+  <div id="controls">
+    <div class="set velocity">
+      <i data-icon="speed"></i><span>速度</span>
+      <input type="range" min="1" max="10" value="4" id="speed" aria-label="滚动速度">
+      <output id="rate">4</output>
+    </div>
+    <div class="buttons">
+      <button id="back" class="flat" title="重置 (R)"><i data-icon="back"></i>重置</button>
+      <button id="go" class="primary" aria-label="开始" aria-keyshortcuts="Space">
+        <i id="playIcon" data-icon="play"></i><span id="playLabel">开始</span><kbd>空格</kbd>
+      </button>
+      <button id="next" class="flat" title="下一段 (↓)"><i data-icon="next"></i>下段</button>
+    </div>
+    <div class="set font">
+      <span>字号</span>
+      <div class="step">
+        <button id="minus" class="flat" title="减小字号 (−)" aria-label="减小字号"><i data-icon="minus"></i></button>
+        <output id="size"></output>
+        <button id="plus" class="flat" title="增大字号 (+)" aria-label="增大字号"><i data-icon="plus"></i></button>
+      </div>
+    </div>
+  </div>
+</footer>
+<dialog id="editor" aria-labelledby="editorTitle">
+  <form id="draft">
+    <div class="heading">
+      <h1 id="editorTitle">新建稿件</h1><span class="spacer"></span><button id="cancel" type="button" class="flat" aria-label="关闭编辑"><i data-icon="close"></i></button>
+    </div>
+    <label class="title"><span>标题</span><input id="name" maxlength="60" placeholder="未命名稿件" autocomplete="off"></label>
+    <textarea id="copy" placeholder="在此粘贴或输入台词，换行可分段。" aria-label="稿件正文" spellcheck="false"></textarea>
+    <div class="editorFoot"><div><span id="stats"></span><small id="saveHint"></small></div>
+      <span class="spacer"></span><button type="button" id="discard">取消</button>
+      <button id="save" type="submit" class="primary">本页暂存</button>
+    </div>
+  </form>
+</dialog>
+<p id="toast" role="status" hidden></p>
+</body>
+</html>
