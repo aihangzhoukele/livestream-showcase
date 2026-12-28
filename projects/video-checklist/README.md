@@ -1,5 +1,7 @@
 # 发片检查
 
+[← 全部工作台与工具](../../README.md) · [下载完整合集 ZIP](https://codeload.github.com/aihangzhoukele/livestream-showcase/zip/refs/heads/main)
+
 **AI杭州可乐**
 
 核对标题、封面、开场、证据、字幕、预览、授权七项文字材料。

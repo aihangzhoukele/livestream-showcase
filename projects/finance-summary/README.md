@@ -1,5 +1,7 @@
 # 衡见财务
 
+[← 全部工作台与工具](../../README.md) · [下载完整合集 ZIP](https://codeload.github.com/aihangzhoukele/livestream-showcase/zip/refs/heads/main)
+
 **AI杭州可乐**
 
 收支汇总模块。在内存中计算有效笔数、收入、支出和净额，可以按日期或部门筛选。仅含计算函数与虚构测试。

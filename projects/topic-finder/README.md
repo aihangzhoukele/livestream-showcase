@@ -1,5 +1,7 @@
 # 爆款选题
 
+[← 全部工作台与工具](../../README.md) · [下载完整合集 ZIP](https://codeload.github.com/aihangzhoukele/livestream-showcase/zip/refs/heads/main)
+
 **AI杭州可乐**
 
 在样本中筛选近 3 天、粉丝不超过 3 万的条目，按本次点赞与常态点赞的比值取前三。

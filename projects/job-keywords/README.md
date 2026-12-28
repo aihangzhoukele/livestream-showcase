@@ -1,5 +1,7 @@
 # 招聘初筛
 
+[← 全部工作台与工具](../../README.md) · [下载完整合集 ZIP](https://codeload.github.com/aihangzhoukele/livestream-showcase/zip/refs/heads/main)
+
 **AI杭州可乐**
 
 逐项对照岗位关键词与经历，列出已提及、待核实内容和面试追问。

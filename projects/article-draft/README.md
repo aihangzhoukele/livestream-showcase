@@ -1,5 +1,7 @@
 # 公众号写作
 
+[← 全部工作台与工具](../../README.md) · [下载完整合集 ZIP](https://codeload.github.com/aihangzhoukele/livestream-showcase/zip/refs/heads/main)
+
 **AI杭州可乐**
 
 将标题和素材分成摘要、正文段落与发稿前提示。

@@ -1,5 +1,7 @@
 # 飞书群报
 
+[← 全部工作台与工具](../../README.md) · [下载完整合集 ZIP](https://codeload.github.com/aihangzhoukele/livestream-showcase/zip/refs/heads/main)
+
 **AI杭州可乐**
 
 按关键词把去重后的消息分到进度、待办、风险和其他四类。

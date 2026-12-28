@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>工作台合集 · AI杭州可乐</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#142e31;--accent:#006957;--line:#dce5e2;--muted:#526769}
+body{margin:0;background:#f5f8f6;color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+button,input{font:inherit;color:inherit}button,a{cursor:pointer}a{color:inherit;text-decoration:none}button{padding:0;border:0;background:transparent}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #079d82;outline-offset:4px}
+svg{width:1.2em;height:1.2em;flex:none}
+.wrap{width:min(1180px,92%);margin:auto}
+header{background:white;border-bottom:1px solid var(--line)}
+header .wrap,.brand,.bar,nav,.top,.action,.links,footer{display:flex;align-items:center}
+header .wrap,.bar,.top,footer{justify-content:space-between}
+header .wrap{min-height:70px}
+.brand{gap:12px;font-size:19px;letter-spacing:-.4px;font-weight:750}
+.brand svg{width:36px;height:36px}
+.source{font-size:14px;color:var(--muted);padding:5px}
+.source:hover,.manual:hover{text-decoration:underline;color:var(--accent)}
+.bar{gap:18px;margin:36px 0 24px;align-items:flex-end}
+h1,h2,p{margin:0}h1{font-size:clamp(30px,3.5vw,42px);letter-spacing:-1px;line-height:1.25;font-weight:740}
+.intro{font-size:14px;margin-top:8px;color:var(--muted)}
+.search{display:flex;align-items:center;color:var(--muted);gap:10px;padding:0 15px;background:white;border:1px solid #cddbd5;border-radius:12px;width:min(320px,40%)}
+.search:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px #09776219}
+.search input{display:block;padding:12px 0;min-width:0;border:none;background:none;flex:1;outline:0;color:var(--ink);font-size:15px}
+nav{gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:17px;margin-bottom:20px}
+nav button{font-size:14px;font-weight:550;padding:6px 15px;border-radius:24px;color:var(--muted)}
+nav button:hover{background:#e7efec}
+nav button[aria-pressed=true]{background:var(--ink);color:white}
+#count{color:var(--muted);font-size:14px;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.card{position:relative;display:flex;flex-direction:column;text-align:left;padding:19px 20px;background:#fff;border-radius:16px;border:1px solid var(--line);box-shadow:0 2px 3px #253a2e04}
+.card[hidden]{display:none}
+.card:hover{border-color:#88b7ab;box-shadow:0 5px 17px #233b3310}
+.top{width:100%;margin-bottom:13px}
+.kind{color:var(--muted);font-weight:500;font-size:12px}
+.icon{display:grid;width:42px;height:42px;place-items:center;border-radius:13px}
+.icon svg{height:24px;width:24px}
+.jade{color:#007560;background:#dcf5ec}.orange{color:#a0520c;background:#fff0d6}
+.blue{color:#315fc0;background:#e6efff}.violet{color:#6845bb;background:#f1ebff}.coral{color:#bc453a;background:#ffebe7}
+.card strong{font-size:18px;font-weight:660;line-height:1.45;letter-spacing:-.35px;text-wrap:balance}
+.description{display:block;text-wrap:balance;color:var(--muted);font-size:14px;margin-top:5px;margin-bottom:14px}
+.action{gap:7px;font-size:13px;font-weight:600;color:var(--accent);margin-top:auto}
+.action svg{height:16px;width:16px}
+.card:hover .action{gap:11px}
+#empty{text-align:center;padding:55px 0}
+#empty button,.manual{color:var(--accent);font-weight:600}
+#empty button{padding:10px;text-decoration:underline}
+footer{font-size:13px;gap:12px;color:var(--muted);margin-top:30px;padding:20px 0 36px;border-top:1px solid var(--line)}
+dialog{width:min(540px,93%);max-height:90dvh;padding:29px;border:0;border-radius:20px;color:inherit}
+dialog::backdrop{background:#041c22a6}
+dialog h2{font-size:23px;line-height:1.45;padding-right:38px}
+dialog p{margin:16px 0;color:var(--muted);font-size:15px}
+#close{position:absolute;top:20px;right:18px;background:#f0f5f3;border-radius:50%;width:36px;height:36px;font:24px/1 sans-serif}
+.sample{background:#102e32;color:#f2faf9;padding:15px 17px;border-radius:12px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.7 ui-monospace,monospace;margin:0 0 8px}
+.copy{display:block;margin-left:auto;color:#adf5db;font-size:13px;font-weight:550;padding:3px 8px;border:1px solid #a2eadc5c;border-radius:6px}
+.links{gap:16px;flex-wrap:wrap;margin-top:22px;font-size:14px}
+.start{padding:10px 16px;background:var(--accent);color:white;border-radius:10px;font-weight:600}
+@media(max-width:1040px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:790px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bar{flex-direction:column;align-items:stretch;margin:24px 0 14px}.search{width:100%}nav button{padding:6px 11px}#count{font-size:12px}.intro{max-width:40em}}
+@media(max-width:540px){.grid{gap:11px}.wrap{width:92%}header .wrap{min-height:58px}.brand{font-size:17px;gap:8px}.brand svg{width:30px;height:30px}.source{font-size:12px}.intro{font-size:13px}.card{padding:14px}.card strong{font-size:16px}.kind{font-size:11px}.icon{height:32px;width:32px;border-radius:10px}.icon svg{width:19px;height:19px}.description{font-size:13px}.top{margin-bottom:10px}nav{gap:3px;margin-bottom:14px;padding-bottom:12px}nav button{font-size:13px;padding:6px 8px}footer{align-items:flex-start;flex-direction:column}dialog{padding:24px 20px}}
+@media(max-width:345px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true">
+    <rect width="40" height="40" rx="12" fill="#0d4945"/>
+    <path d="M9 11h7v18H9zM19 20h12v9H19z" fill="#ecfff9"/>
+    <path d="M24 6q0 7-7 7 7 0 7 7 0-7 7-7-7 0-7-7" fill="#a8ee85"/>
+  </svg>AI杭州可乐</div>
+  <a class="source" href="https://github.com/aihangzhoukele/livestream-showcase" target="_blank" rel="noopener noreferrer">GitHub 仓库 ↗</a>
+</div></header>
+<main class="wrap">
+  <div class="bar">
+    <div><h1>工作台合集</h1><p class="intro">离线工具可直接打开，其他项目附有操作步骤。</p></div>
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      <input id="search" type="search" placeholder="搜索项目或用途" aria-label="搜索项目或用途" autocomplete="off">
+    </label>
+  </div>
+  <nav aria-label="项目分类">
+    <button aria-pressed="true">全部</button><button aria-pressed="false">教学</button>
+    <button aria-pressed="false">求职</button><button aria-pressed="false">内容</button>
+    <button aria-pressed="false">办公</button><button aria-pressed="false">开发</button>
+    <button aria-pressed="false">游戏</button>
+    <span id="count" role="status"></span>
+  </nav>
+  <section class="grid" aria-label="工作台列表">
+      <button class="card" data-category="教学" data-key="teacher-desk" type="button" data-guide="teacher-desk" aria-haspopup="dialog">
+        <span class="top"><span class="icon jade"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8l10-5 10 5-10 5z M6 10v6q6 5 12 0v-6 M22 8v7"/></svg></span><span class="kind">本机服务</span></span>
+        <strong>知序 · 教师工作台</strong><span class="description">备课排课、批卷、整理错题和导出课件。</span>
+        <span class="action">启动指南<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M13 6l6 6-6 6"/></svg></span>
+      </button>
+      <button class="card" data-category="求职" data-key="personal-resume-studio" type="button" data-guide="personal-resume-studio" aria-haspopup="dialog">
+        <span class="top"><span class="icon blue"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V6q0-2 2-2 M3 8h18 M6 6h.1 M9 6h.1 M6 16l3-3 3 3 3-4 3 4"/></svg></span><span class="kind">AI 技能</span></span>
+        <strong>个人简历网站工作室</strong><span class="description">按模板制作个人网站，检查并打包发布。</span>
+        <span class="action">使用指南<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M13 6l6 6-6 6"/></svg></span>
+      </button>
+      <a class="card" data-category="求职" data-key="resume-organizer" href="projects/resume-organizer/index.html" target="_blank" rel="noopener noreferrer">
+        <span class="top"><span class="icon orange"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h10l4 4v14H5z M14 3v5h5 M8 12h7 M8 16h5"/></svg></span><span class="kind">离线网页</span></span>
+        <strong>简历工坊</strong><span class="description">梳理工作经历、量化成果和待补材料。</span>
+        <span class="action">打开<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="card" data-category="求职" data-key="job-keywords" href="projects/job-keywords/index.html" target="_blank" rel="noopener noreferrer">
+        <span class="top"><span class="icon violet"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.3 13.3L20 20 M16 9.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0 M7 9.5l1.6 1.6L12 8"/></svg></span><span class="kind">离线网页</span></span>
+        <strong>招聘初筛</strong><span class="description">对照岗位要求，标出匹配项和面试追问。</span>
+        <span class="action">打开<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="card" data-category="内容" data-key="ai-brief" href="projects/ai-brief/index.html" target="_blank" rel="noopener noreferrer">
+        <span class="top"><span class="icon orange"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16h20 M5 20h14 M7 16a5 5 0 0 1 10 0 M12 3v3 M4 7l2 2 M20 7l-2 2 M2 12l2 1 M22 12l-2 1"/></svg></span><span class="kind">离线网页</span></span>
+        <strong>AI 晨报</strong><span class="description">将消息去重，分开列出有链接和待补来源的内容。</span>
+        <span class="action">打开<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="card" data-category="内容" data-key="model-ranking" href="projects/model-ranking/index.html" target="_blank" rel="noopener noreferrer">
+        <span class="top"><span class="icon blue"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18 M4 16v-4h3v4 M10.5 16V4h3v12 M17 16V8h3v8"/></svg></span><span class="kind">离线网页</span></span>
+        <strong>模型榜单</strong><span class="description">按分数排名，查看并列名次和分差。</span>
+        <span class="action">打开<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="card" data-category="内容" data-key="topic-finder" href="projects/topic-finder/index.html" target="_blank" rel="noopener noreferrer">
+        <span class="top"><span class="icon coral"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c-5 0-8-3-8-7 0-3 1-5 4-8 0 3 1 4 2 4C13 7 13 5 12 2c4 2 8 8 8 13 0 4-3 7-8 7z M10 21q-2-3 3-7 4 4 1 7"/></svg></span><span class="kind">离线网页</span></span>
+        <strong>爆款选题</strong><span class="description">比较近期点赞与常态表现，筛出三个选题。</span>
+        <span class="action">打开<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="card" data-category="内容" data-key="teleprompter" href="projects/teleprompter/index.html" target="_blank" rel="noopener noreferrer">
+        <span class="top"><span class="icon jade"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H3z M12 17v3 M8 20h8 M7 8h10 M7 12h7"/></svg></span><span class="kind">离线网页</span></span>
+        <strong>直播提词器</strong><span class="description">滚动显示讲稿，调整速度、字号和镜像。</span>
+        <span class="action">打开<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="card" data-category="内容" data-key="article-draft" href="projects/article-draft/index.html" target="_blank" rel="noopener noreferrer">
+        <span class="top"><span class="icon violet"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 12v7q0 2-2 2H5q-2 0-2-2V7q0-2 2-2h7 M9 12l9-9 3 3-9 9-4 1z"/></svg></span><span class="kind">离线网页</span></span>
+        <strong>公众号写作</strong><span class="description">把素材整理成标题、摘要、正文和发布提示。</span>
+        <span class="action">打开<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="card" data-category="内容" data-key="note-planner" href="projects/note-planner/index.html" target="_blank" rel="noopener noreferrer">
+        <span class="top"><span class="icon coral"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v18l-7-4-7 4z M9 8h6 M9 12h4"/></svg></span><span class="kind">离线网页</span></span>
+        <strong>小红书笔记</strong><span class="description">拆分封面文案、图文页和正文要点。</span>
+        <span class="action">打开<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="card" data-category="内容" data-key="video-checklist" href="projects/video-checklist/index.html" target="_blank" rel="noopener noreferrer">
+        <span class="top"><span class="icon jade"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v15H3z M3 10h18 M9 5L6 10 M16 5l-3 5 M9 15l2 2 4-4"/></svg></span><span class="kind">离线网页</span></span>
+        <strong>发片检查</strong><span class="description">逐项核对标题、封面、素材授权等七项内容。</span>
+        <span class="action">打开<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="card" data-category="办公" data-key="group-digest" href="projects/group-digest/index.html" target="_blank" rel="noopener noreferrer">
+        <span class="top"><span class="icon blue"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H10l-6 4v-4H3z M7 9h10 M7 13h6"/></svg></span><span class="kind">离线网页</span></span>
+        <strong>飞书群报</strong><span class="description">按关键词整理进度、问题、风险与待办。</span>
+        <span class="action">打开<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <button class="card" data-category="办公" data-key="finance-summary" type="button" data-guide="finance-summary" aria-haspopup="dialog">
+        <span class="top"><span class="icon jade"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h16v5 M3 4v14q0 2 2 2h16V8H5Q3 8 3 6 M21 12h-5v4h5"/></svg></span><span class="kind">Node.js 模块</span></span>
+        <strong>衡见财务</strong><span class="description">按日期或部门汇总收入、支出和净额。</span>
+        <span class="action">运行示例<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M13 6l6 6-6 6"/></svg></span>
+      </button>
+      <button class="card" data-category="开发" data-key="ciyuan" type="button" data-guide="ciyuan" aria-haspopup="dialog">
+        <span class="top"><span class="icon blue"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l-1 4c0 3 5 4 5 8 0 3-2 5-3 6H7q-3-3-3-6c0-4 5-5 5-8z M9 7h6 M5 13q7 4 14 0"/></svg></span><span class="kind">Node.js 模块</span></span>
+        <strong>瓷源</strong><span class="description">筛查陶瓷图录文字中需要复核的线索。</span>
+        <span class="action">运行示例<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M13 6l6 6-6 6"/></svg></span>
+      </button>
+      <button class="card" data-category="开发" data-key="launcher-paths" type="button" data-guide="launcher-paths" aria-haspopup="dialog">
+        <span class="top"><span class="icon violet"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h6v6H4z M14 15h6v6h-6z M7 9v7q0 2 2 2h5 M14 6h6 M17 3l3 3-3 3"/></svg></span><span class="kind">Swift 模块</span></span>
+        <strong>直播展示路径计算</strong><span class="description">用虚构目录演示 macOS 启动器的路径计算。</span>
+        <span class="action">运行示例<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M13 6l6 6-6 6"/></svg></span>
+      </button>
+      <a class="card" data-category="游戏" data-key="flock" href="projects/flock/index.html" target="_blank" rel="noopener noreferrer">
+        <span class="top"><span class="icon orange"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9q-4-2-4 2 0 4 4 3 M18 9q4-2 4 2 0 4-4 3 M6 10v5a6 6 0 0 0 12 0v-5 M7 10a3 3 0 0 1 1-6q4-4 8 0a3 3 0 0 1 1 6q-2 2-4 0-4 2-6 0 M9 14v1 M15 14v1 M11 18h2"/></svg></span><span class="kind">离线游戏</span></span>
+        <strong>咩咩牧场</strong><span class="description">凑齐三张相同的牌，闯过九关，送小羊回家。</span>
+        <span class="action">打开<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M13 6l6 6-6 6"/></svg></span>
+      </a>
+  </section>
+  <div id="empty" hidden><p>没有匹配的项目，试试其他关键词。</p><button>显示全部项目</button></div>
+  <footer><span>AI杭州可乐 · 本地工作台目录</span><a class="manual" target="_blank" rel="noopener noreferrer" href="https://github.com/aihangzhoukele/livestream-showcase#readme">查看全部使用说明 ↗</a></footer>
+</main>
+<dialog aria-labelledby="title">
+  <button id="close" aria-label="关闭">×</button>
+  <div id="content"></div>
+</dialog>
+    <template id="guide-teacher-desk">
+      <h2 id="title">知序 · 教师工作台</h2>
+      <p>在终端打开解压后的合集根目录。需要 Node.js 22.13 或更高的兼容版本和 npm。首次运行时执行下面三行命令。以后进入工作台目录后，只需执行最后一行。</p>
+      <div class="sample"><pre><code>cd projects/teacher-desk
+npm ci
+npm run dev</code></pre><button type="button" class="copy">复制命令</button></div>
+      <p>等终端显示 5173 端口后，保持终端运行并打开工作台。演示班无需密钥。结束时按 Ctrl+C。</p>
+      <div class="links"><a class="start" href="http://127.0.0.1:5173/" target="_blank" rel="noopener noreferrer">打开已启动的工作台 ↗</a><a class="manual" href="https://github.com/aihangzhoukele/livestream-showcase/tree/main/projects/teacher-desk" target="_blank" rel="noopener noreferrer">在线说明 ↗</a></div>
+    </template>
+    <template id="guide-personal-resume-studio">
+      <h2 id="title">个人简历网站工作室</h2>
+      <p>先预览自带模板，或让能读取文件的 AI 按下面的提示准备网站。需要安装技能时，选取完整的 personal-resume-studio 文件夹。</p>
+      <div class="sample"><pre><code>请读取 projects/personal-resume-studio/SKILL.md，帮我制作个人简历网站。先在本地预览，等我确认后再发布。</code></pre><button type="button" class="copy">复制提示词</button></div>
+      <p>辅助脚本使用 Python 3.9 或更高版本。请将个人资料保存在合集之外。</p>
+      <div class="links"><a class="start" href="projects/personal-resume-studio/assets/starter/index.html" target="_blank" rel="noopener noreferrer">预览网站底稿 ↗</a><a class="manual" href="https://github.com/aihangzhoukele/livestream-showcase/tree/main/projects/personal-resume-studio" target="_blank" rel="noopener noreferrer">在线说明 ↗</a></div>
+    </template>
+    <template id="guide-finance-summary">
+      <h2 id="title">衡见财务</h2>
+      <p>需要 Node.js 22 或兼容版本。在解压后的合集根目录打开终端，执行下面两行。</p>
+      <div class="sample"><pre><code>cd projects/finance-summary
+node -e &quot;const {summarize}=require(&#x27;./summary.cjs&#x27;); console.log(summarize([{date:&#x27;2026-01-01&#x27;,type:&#x27;income&#x27;,amount:20},{date:&#x27;2026-01-02&#x27;,type:&#x27;expense&#x27;,amount:8}]).net)&quot;</code></pre><button type="button" class="copy">复制命令</button></div>
+      <p>示例使用虚构的收入 20 和支出 8，预期净额为 12。</p>
+      <div class="links"><a class="manual" href="https://github.com/aihangzhoukele/livestream-showcase/tree/main/projects/finance-summary" target="_blank" rel="noopener noreferrer">在线说明 ↗</a></div>
+    </template>
+    <template id="guide-ciyuan">
+      <h2 id="title">瓷源</h2>
+      <p>需要 Node.js 22 或兼容版本。在解压后的合集根目录打开终端，执行下面两行。</p>
+      <div class="sample"><pre><code>cd projects/ciyuan
+node --input-type=module -e &quot;import {screen} from &#x27;./src/screen.mjs&#x27;; console.log(screen({title:&#x27;青花碗&#x27;, description:&#x27;口沿曾修复&#x27;}).level)&quot;</code></pre><button type="button" class="copy">复制命令</button></div>
+      <p>预期输出「建议复核」。这个模块只处理文字，不鉴定真伪。</p>
+      <div class="links"><a class="manual" href="https://github.com/aihangzhoukele/livestream-showcase/tree/main/projects/ciyuan" target="_blank" rel="noopener noreferrer">在线说明 ↗</a></div>
+    </template>
+    <template id="guide-launcher-paths">
+      <h2 id="title">直播展示路径计算</h2>
+      <p>在已配备 Swift 工具链和 Foundation 的 macOS 上，从解压后的合集根目录打开终端。</p>
+      <div class="sample"><pre><code>cd projects/launcher-paths
+swiftc HubLayout.swift main.swift -o layout-check
+./layout-check</code></pre><button type="button" class="copy">复制命令</button></div>
+      <p>预期输出模拟路径 /example/desk/直播展示/Demo.app。此示例只计算路径，不读取桌面或启动应用。</p>
+      <div class="links"><a class="manual" href="https://github.com/aihangzhoukele/livestream-showcase/tree/main/projects/launcher-paths" target="_blank" rel="noopener noreferrer">在线说明 ↗</a></div>
+    </template>
+<script>
+const cards = Array.from(document.querySelectorAll('.card'))
+const tabs = Array.from(document.querySelectorAll('nav button'))
+const search = document.querySelector('#search')
+const empty = document.querySelector('#empty')
+const modal = document.querySelector('dialog')
+const content = document.querySelector('#content')
+function update() {
+  const group = tabs.find(tab => tab.getAttribute('aria-pressed') === 'true').textContent
+  const query = search.value.trim().toLowerCase()
+  let total = 0
+  for (const card of cards) {
+    const text = [card.textContent,card.dataset.key,card.dataset.category].join(' ').toLowerCase()
+    card.hidden = (group !== '全部' && group !== card.dataset.category) || !text.includes(query)
+    if (!card.hidden) total++
+  }
+  document.querySelector('#count').textContent = total + ' 项'
+  empty.hidden = total > 0
+}
+for (const tab of tabs) tab.onclick = () => {
+  for (const other of tabs) other.setAttribute('aria-pressed', String(tab === other))
+  update()
+}
+search.oninput = update
+empty.querySelector('button').onclick = () => { search.value = ''; tabs[0].click(); search.focus() }
+
+for (const card of cards.filter(c => c.dataset.guide)) card.onclick = () => {
+  const guide = document.getElementById('guide-' + card.dataset.guide)
+  content.replaceChildren(guide.content.cloneNode(true))
+  const button = content.querySelector('.copy')
+  const code = content.querySelector('code')
+  button.onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(code.textContent)
+      button.textContent = '已复制'
+    } catch {
+      const range = document.createRange()
+      range.selectNodeContents(code)
+      const sel = getSelection()
+      sel.removeAllRanges()
+      sel.addRange(range)
+      button.textContent = '已选中，请手动复制'
+    }
+  }
+  modal.showModal()
+}
+document.querySelector('#close').onclick = () => modal.close()
+modal.onclick = event => {
+  if (event.target !== modal) return
+  const box = modal.getBoundingClientRect()
+  if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) modal.close()
+}
+update()
+</script>
+</body>
+</html>

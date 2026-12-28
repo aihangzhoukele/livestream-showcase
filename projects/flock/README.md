@@ -1,12 +1,14 @@
 # 咩咩牧场
 
+[← 全部工作台与工具](../../README.md) · [下载完整合集 ZIP](https://codeload.github.com/aihangzhoukele/livestream-showcase/zip/refs/heads/main)
+
 **AI杭州可乐** · 原创三张配对游戏 · 2026-12-27 源码快照
 
 把相同的三张牌放进七格槽，帮小羊回家。九关全部开放，支持鼠标、触屏和键盘，可在浏览器离线游玩。
 
 ## 获取与运行
 
-1. [下载合集 ZIP](https://github.com/WX-kele00990099/livestream-showcase/archive/refs/heads/main.zip) 并解压，进入 `projects/flock/`。
+1. 从上方下载合集 ZIP 并解压，进入 `projects/flock/`。
 2. 保持文件结构完整，用现代浏览器打开 [index.html](index.html) 的本地副本。游玩无需 Node.js、服务器、账户或外部素材。
 3. 从「风车草坡」开始，点亮色牌。也可以点顶部的关卡木牌，直接挑选其他关卡。
 

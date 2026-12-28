@@ -1,5 +1,7 @@
 # 瓷源
 
+[← 全部工作台与工具](../../README.md) · [下载完整合集 ZIP](https://codeload.github.com/aihangzhoukele/livestream-showcase/zip/refs/heads/main)
+
 **AI杭州可乐**
 
 按陶瓷图录文字提示可能需要复核的款识、修复、仿制或来源线索。它不查看图片，不能判断真伪。

@@ -1,5 +1,7 @@
 # 直播提词器
 
+[← 全部工作台与工具](../../README.md) · [下载完整合集 ZIP](https://codeload.github.com/aihangzhoukele/livestream-showcase/zip/refs/heads/main)
+
 **AI杭州可乐**
 
 浏览器提词器，支持滚动、调速、字号、镜像、专注模式和跳段。

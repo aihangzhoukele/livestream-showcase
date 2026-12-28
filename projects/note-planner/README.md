@@ -1,5 +1,7 @@
 # 小红书笔记
 
+[← 全部工作台与工具](../../README.md) · [下载完整合集 ZIP](https://codeload.github.com/aihangzhoukele/livestream-showcase/zip/refs/heads/main)
+
 **AI杭州可乐**
 
 用首行生成封面文案，按后续各行安排图文页和编号正文。

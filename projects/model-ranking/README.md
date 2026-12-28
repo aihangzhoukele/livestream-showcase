@@ -1,5 +1,7 @@
 # 模型榜单
 
+[← 全部工作台与工具](../../README.md) · [下载完整合集 ZIP](https://codeload.github.com/aihangzhoukele/livestream-showcase/zip/refs/heads/main)
+
 **AI杭州可乐**
 
 按输入分数从高到低排序，显示并列名次和最高、最低分之差。

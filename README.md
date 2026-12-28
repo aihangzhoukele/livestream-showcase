@@ -1,45 +1,49 @@
-# 直播展示工作台
+# AI杭州可乐 · 工作台合集
 
-**AI杭州可乐**
+[下载全部 16 项（ZIP）](https://codeload.github.com/aihangzhoukele/livestream-showcase/zip/refs/heads/main) · [教师工作台](projects/teacher-desk/README.md) · [个人简历网站工作室](projects/personal-resume-studio/README.md)
 
-合集共 15 项，包括 10 个离线工具、3 个独立模块、1 款游戏和 1 个教师工作台。每个目录的 README 都包含操作示例、依赖、测试状态与功能边界。各目录独立运行，不需要统一的桌面启动器。
+**第一次使用**　解压后，双击最外层的 `index.html` 打开总目录。你可以按名称搜索，也可以按用途筛选。保留 `projects/` 文件夹和目录页的相对位置。
 
-## 游戏与教学
+- **11 个离线网页和游戏**　从目录直接打开，数据在本机处理。
+- **教师工作台**　需要 Node.js 和 npm。按「启动指南」运行后，用演示班体验备课、批卷和排课。
+- **个人简历网站工作室**　可直接预览网站底稿，也可把完整的技能目录交给 AI。
+- **3 个代码模块**　点「运行示例」查看命令和预期结果。
 
-| 项目 | 用途 | 运行方式 |
-|---|---|---|
-| [咩咩牧场](projects/flock/README.md) | 九关原创三张配对游戏，支持撤回、提示、洗牌和续玩 | 解压后打开 `projects/flock/index.html`，可选构建 macOS 版 |
-| [知序 · 教师工作台](projects/teacher-desk/README.md) | 管理班级与课表，备课、批卷、整理错题和导出课件 | 基于 v1.0.1 的本地版，需 Node.js 和 npm，AI 功能可选 |
+## 全部项目
 
-## 浏览器工具
+点击项目名称查看使用说明、依赖、测试方法和功能边界。
 
-保留同一目录内的脚本与样式，用浏览器打开对应的 `index.html`。页面使用虚构示例，离线处理输入。
+| 项目 | 能做什么 | 使用方式 |
+| --- | --- | --- |
+| [知序 · 教师工作台](projects/teacher-desk/README.md) | 备课排课、批卷、整理错题和导出课件。 | 本机服务 |
+| [个人简历网站工作室](projects/personal-resume-studio/README.md) | 按模板制作个人网站，检查并打包发布。 | AI 技能 |
+| [简历工坊](projects/resume-organizer/README.md) | 梳理工作经历、量化成果和待补材料。 | 离线网页 |
+| [招聘初筛](projects/job-keywords/README.md) | 对照岗位要求，标出匹配项和面试追问。 | 离线网页 |
+| [AI 晨报](projects/ai-brief/README.md) | 将消息去重，分开列出有链接和待补来源的内容。 | 离线网页 |
+| [模型榜单](projects/model-ranking/README.md) | 按分数排名，查看并列名次和分差。 | 离线网页 |
+| [爆款选题](projects/topic-finder/README.md) | 比较近期点赞与常态表现，筛出三个选题。 | 离线网页 |
+| [直播提词器](projects/teleprompter/README.md) | 滚动显示讲稿，调整速度、字号和镜像。 | 离线网页 |
+| [公众号写作](projects/article-draft/README.md) | 把素材整理成标题、摘要、正文和发布提示。 | 离线网页 |
+| [小红书笔记](projects/note-planner/README.md) | 拆分封面文案、图文页和正文要点。 | 离线网页 |
+| [发片检查](projects/video-checklist/README.md) | 逐项核对标题、封面、素材授权等七项内容。 | 离线网页 |
+| [飞书群报](projects/group-digest/README.md) | 按关键词整理进度、问题、风险与待办。 | 离线网页 |
+| [衡见财务](projects/finance-summary/README.md) | 按日期或部门汇总收入、支出和净额。 | Node.js 模块 |
+| [瓷源](projects/ciyuan/README.md) | 筛查陶瓷图录文字中需要复核的线索。 | Node.js 模块 |
+| [直播展示路径计算](projects/launcher-paths/README.md) | 用虚构目录演示 macOS 启动器的路径计算。 | Swift 模块 |
+| [咩咩牧场](projects/flock/README.md) | 凑齐三张相同的牌，闯过九关，送小羊回家。 | 离线游戏 |
 
-| 工具与说明 | 用途 |
-|---|---|
-| [AI 晨报](projects/ai-brief/README.md) | 按整行去重，将带网址的消息和待补来源的消息分开。 |
-| [模型榜单](projects/model-ranking/README.md) | 按输入分数从高到低排序，显示并列名次和最高、最低分之差。 |
-| [爆款选题](projects/topic-finder/README.md) | 在样本中筛选近 3 天、粉丝不超过 3 万的条目，按本次点赞与常态点赞的比值取前三。 |
-| [发片检查](projects/video-checklist/README.md) | 核对标题、封面、开场、证据、字幕、预览、授权七项文字材料。 |
-| [公众号写作](projects/article-draft/README.md) | 将标题和素材分成摘要、正文段落与发稿前提示。 |
-| [小红书笔记](projects/note-planner/README.md) | 用首行生成封面文案，按后续各行安排图文页和编号正文。 |
-| [飞书群报](projects/group-digest/README.md) | 按关键词把去重后的消息分到进度、待办、风险和其他四类。 |
-| [招聘初筛](projects/job-keywords/README.md) | 逐项对照岗位关键词与经历，列出已提及、待核实内容和面试追问。 |
-| [简历工坊](projects/resume-organizer/README.md) | 把履历素材分为职业方向、项目经历、含数字的成果线索和待补材料。 |
-| [直播提词器](projects/teleprompter/README.md) | 滚动阅读、镜像、调速与临时编辑。 |
+## 交给 AI 打开
 
-## 独立模块
+把下面这段话复制给能读取文件、运行命令的 AI 助手。
 
-| 模块与说明 | 提供的功能 | 实测环境 |
-|---|---|---|
-| [瓷源](projects/ciyuan/README.md) | 陶瓷图录文字复核线索 | Node.js 22 |
-| [衡见财务](projects/finance-summary/README.md) | 按日期、部门汇总收支 | Node.js 22 |
-| [直播展示路径计算](projects/launcher-paths/README.md) | 推导应用路径，不访问真实桌面 | macOS、Swift 和 Foundation |
+> 请在 GitHub 找到用户名为 `aihangzhoukele` 的「AI杭州可乐」，核对其仓库 `livestream-showcase`。将完整合集下载并解压到一个新文件夹，打开根目录的 `index.html`，让我看到所有项目。然后按 `projects/teacher-desk/README.md` 启动教师工作台，用演示班验证可以正常打开。需要安装软件时先告诉我，不要修改我的已有项目或上传个人资料。
 
 ## 署名与许可
 
-本项目由 AI杭州可乐 整理。各项目的参考来源见相应说明与源码。本仓库未指定新的软件许可证，已有第三方署名与许可各自保留。联系二维码仅供添加微信好友。
+合集由 AI杭州可乐 整理。个人简历网站工作室及其自带底稿保留[原 MIT 许可](projects/personal-resume-studio/LICENSE)，适用范围限于该项目。其他项目未新增软件许可证，第三方署名与许可见对应目录。请把个人履历、学生名单、备份和凭据保存在仓库外。
 
 ## 联系 AI杭州可乐
+
+以下二维码仅供添加微信好友。
 
 <img src="assets/wechat.png" width="356" alt="AI杭州可乐的微信加好友二维码">

@@ -1,12 +1,14 @@
 # 知序 · 教师工作台
 
+[← 全部工作台与工具](../../README.md) · [下载完整合集 ZIP](https://codeload.github.com/aihangzhoukele/livestream-showcase/zip/refs/heads/main)
+
 **AI杭州可乐** · 基于 v1.0.1 的本地运行版
 
 面向单个教师，串联备课、出题、批卷、错题、课表和班级管理。第一次打开会看到一个演示班，包含 32 个编号示例和一周课表。任务记录和错题本从空白开始。
 
 ## 获取与启动
 
-1. [下载合集 ZIP](https://github.com/WX-kele00990099/livestream-showcase/archive/refs/heads/main.zip) 并解压。在终端进入解压目录下的 `projects/teacher-desk/`。
+1. 从上方下载合集 ZIP 并解压。在终端进入解压目录下的 `projects/teacher-desk/`。
 2. 准备 Node.js 22.13 或更高的兼容版本及 npm。首次获取依赖需要访问 npm 仓库。React、Vite、TypeScript、文档解析和课件生成组件的版本见 [package.json](package.json) 与[锁文件](package-lock.json)。
 3. 在项目目录执行下列命令，打开 [http://127.0.0.1:5173/](http://127.0.0.1:5173/)。保持终端运行，结束时按 Ctrl+C。
 

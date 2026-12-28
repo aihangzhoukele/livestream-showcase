@@ -1,5 +1,7 @@
 # 直播展示
 
+[← 全部工作台与工具](../../README.md) · [下载完整合集 ZIP](https://codeload.github.com/aihangzhoukele/livestream-showcase/zip/refs/heads/main)
+
 **AI杭州可乐**
 
 独立的 Swift 路径计算示例。给出启动器位置与一个模拟桌面目录，计算应用可能存在的路径。不会读取桌面、搜索、启动或关闭程序。

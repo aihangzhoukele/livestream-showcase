@@ -1,5 +1,7 @@
 # AI 晨报
 
+[← 全部工作台与工具](../../README.md) · [下载完整合集 ZIP](https://codeload.github.com/aihangzhoukele/livestream-showcase/zip/refs/heads/main)
+
 **AI杭州可乐**
 
 按整行去重，将带网址的消息和待补来源的消息分开。

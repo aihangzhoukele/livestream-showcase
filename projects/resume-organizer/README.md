@@ -1,5 +1,7 @@
 # 简历工坊
 
+[← 全部工作台与工具](../../README.md) · [下载完整合集 ZIP](https://codeload.github.com/aihangzhoukele/livestream-showcase/zip/refs/heads/main)
+
 **AI杭州可乐**
 
 把履历素材分为职业方向、项目经历、含数字的成果线索和待补材料。
@@ -32,7 +34,7 @@
 node check.cjs
 ```
 
-流程参考 `personal-resume-studio`。这里的规则独立实现，不包含该工作流的代码、配置或数据。
+流程参考同一合集的[个人简历网站工作室](../personal-resume-studio/README.md)。这里的规则独立实现，不包含该工作流的代码、配置或数据。
 
 ## 联系 AI杭州可乐
 
