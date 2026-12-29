@@ -85,13 +85,18 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.7 ui-monospace,monos
     </label>
   </div>
   <nav aria-label="项目分类">
-    <button aria-pressed="true">全部</button><button aria-pressed="false">教学</button>
+    <button aria-pressed="true">全部</button><button aria-pressed="false">电商</button><button aria-pressed="false">教学</button>
     <button aria-pressed="false">求职</button><button aria-pressed="false">内容</button>
     <button aria-pressed="false">办公</button><button aria-pressed="false">开发</button>
     <button aria-pressed="false">游戏</button>
     <span id="count" role="status"></span>
   </nav>
   <section class="grid" aria-label="工作台列表">
+      <button class="card" data-category="电商" data-key="shangxi" type="button" data-guide="shangxi" aria-haspopup="dialog">
+        <span class="top"><span class="icon blue"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16l1 14H3L4 7z M8 9V6a4 4 0 0 1 8 0v3 M8 16l3-3 2 2 3-3"/></svg></span><span class="kind">本机服务</span></span>
+        <strong>商析台 · 家居日用电商工作台</strong><span class="description">看销售和短视频，筛选精选联盟高佣爆品，制作商品主图与详情页。</span>
+        <span class="action">启动指南<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M13 6l6 6-6 6"/></svg></span>
+      </button>
       <button class="card" data-category="教学" data-key="teacher-desk" type="button" data-guide="teacher-desk" aria-haspopup="dialog">
         <span class="top"><span class="icon jade"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8l10-5 10 5-10 5z M6 10v6q6 5 12 0v-6 M22 8v7"/></svg></span><span class="kind">本机服务</span></span>
         <strong>知序 · 教师工作台</strong><span class="description">备课排课、批卷、整理错题和导出课件。</span>
@@ -180,6 +185,15 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.7 ui-monospace,monos
   <button id="close" aria-label="关闭">×</button>
   <div id="content"></div>
 </dialog>
+    <template id="guide-shangxi">
+      <h2 id="title">商析台 · 家居日用电商工作台</h2>
+      <p>需要 Node.js 24 或更高版本和 npm。在解压后的合集根目录打开终端，首次运行时执行下面三行。Mac 也可以在项目目录内双击「启动工作台.command」。</p>
+      <div class="sample"><pre><code>cd projects/shangxi
+npm ci
+npm run dev</code></pre><button type="button" class="copy">复制命令</button></div>
+      <p>看到 37821 端口后，保持终端运行，点击下方按钮。进入「高佣选品」，选「精选联盟」，切换佣金率与单件佣金排序，再点「查看详情 → 制作商品图」。演示无需密钥。结束时按 Ctrl+C。</p>
+      <div class="links"><a class="start" href="http://127.0.0.1:37821/" target="_blank" rel="noopener noreferrer">打开已启动的工作台 ↗</a><a class="manual" href="https://github.com/aihangzhoukele/livestream-showcase/blob/main/projects/shangxi/README.md" target="_blank" rel="noopener noreferrer">在线说明 ↗</a></div>
+    </template>
     <template id="guide-teacher-desk">
       <h2 id="title">知序 · 教师工作台</h2>
       <p>在终端打开解压后的合集根目录。需要 Node.js 22.13 或更高的兼容版本和 npm。首次运行时执行下面三行命令。以后进入工作台目录后，只需执行最后一行。</p>
