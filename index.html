@@ -92,6 +92,11 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.7 ui-monospace,monos
     <span id="count" role="status"></span>
   </nav>
   <section class="grid" aria-label="工作台列表">
+      <button class="card" data-category="内容" data-key="frame-studio" type="button" data-guide="frame-studio" aria-haspopup="dialog">
+        <span class="top"><span class="icon violet"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18 M8 4l3 5 M14 4l3 5 M10 12v5l4-2.5z"/></svg></span><span class="kind">本机服务</span></span>
+        <strong>帧序 AI 剪辑工作台</strong><span class="description">从参考片提取模板，用 AI 编导写短剧分镜，文生图、图生视频，自动剪辑并导出 MP4。</span>
+        <span class="action">启动指南<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M13 6l6 6-6 6"/></svg></span>
+      </button>
       <button class="card" data-category="电商" data-key="shangxi" type="button" data-guide="shangxi" aria-haspopup="dialog">
         <span class="top"><span class="icon blue"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16l1 14H3L4 7z M8 9V6a4 4 0 0 1 8 0v3 M8 16l3-3 2 2 3-3"/></svg></span><span class="kind">本机服务</span></span>
         <strong>商析台 · 家居日用电商工作台</strong><span class="description">看销售和短视频，筛选精选联盟高佣爆品，制作商品主图与详情页。</span>
@@ -185,6 +190,16 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.7 ui-monospace,monos
   <button id="close" aria-label="关闭">×</button>
   <div id="content"></div>
 </dialog>
+    <template id="guide-frame-studio">
+      <h2 id="title">帧序 AI 剪辑工作台</h2>
+      <p>准备 Node.js 24 或更高版本、npm、Git、FFmpeg 和 FFprobe。在解压后的合集根目录打开终端，首次执行下列命令。Mac 也可在项目文件夹双击「启动帧序.command」。</p>
+      <div class="sample"><pre><code>cd projects/frame-studio
+npm ci
+npm run build
+npm start</code></pre><button type="button" class="copy">复制命令</button></div>
+      <p>看到 4137 端口后，保持终端运行。用《向山而行》试剪，选「节奏卡点」，点击「一键生成剪辑」再导出 MP4。本地示例无需密钥，AI 生图和视频需要另配模型。结束时按 Ctrl+C。</p>
+      <div class="links"><a class="start" href="http://127.0.0.1:4137/" target="_blank" rel="noopener noreferrer">打开已启动的工作台 ↗</a><a class="manual" href="https://github.com/aihangzhoukele/livestream-showcase/blob/main/projects/frame-studio/README.md" target="_blank" rel="noopener noreferrer">在线说明 ↗</a></div>
+    </template>
     <template id="guide-shangxi">
       <h2 id="title">商析台 · 家居日用电商工作台</h2>
       <p>需要 Node.js 24 或更高版本和 npm。在解压后的合集根目录打开终端，首次运行时执行下面三行。Mac 也可以在项目目录内双击「启动工作台.command」。</p>

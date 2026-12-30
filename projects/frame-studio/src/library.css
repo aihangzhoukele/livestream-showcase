@@ -1,0 +1,98 @@
+:is(.tplPage,.docPage) .librarySearch{position:relative;display:block;min-width:0}
+:is(.tplPage,.docPage) .librarySearch svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);pointer-events:none;color:var(--muted)}
+:is(.tplPage,.docPage) .librarySearch input{padding-left:38px}
+:is(.tplPage,.docPage) .libraryEmpty{display:flex;flex-direction:column;align-items:center;gap:15px;text-align:center;margin:auto;color:var(--muted);padding:42px 10px}
+:is(.tplPage,.docPage) .tplActions{justify-content:flex-end}
+.tplPage .tplTools{flex-wrap:wrap}
+.tplPage .tplTools .librarySearch{width:min(245px,100%)}
+.tplPage .tplTabs{gap:5px}
+.tplPage .tplTabs button{padding:8px 15px;border-radius:8px;color:var(--muted);font-size:13px}
+.tplPage .tplTabs [aria-pressed=true]{background:#a18bff22;color:var(--accent)}
+.tplPage .tplTabs button:hover{color:var(--text)}
+.tplPage .tplGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:18px}
+.tplPage .tplCard{min-width:0;overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:15px;transition:transform .22s,border-color .22s,box-shadow .22s}
+.tplPage .tplCard.active{border-color:#9b7df6aa}
+.tplPage .tplCard:hover{transform:translateY(-3px);border-color:#b59aff99;box-shadow:0 14px 28px #0003}
+.tplPage .tplHero{position:relative;height:auto;aspect-ratio:1.94;width:100%;display:block;padding:0;isolation:isolate;overflow:hidden;border-radius:0}
+.tplPage .tplHero img,.tplPage .tplHero:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .45s;z-index:-1}
+.tplPage .tplHero:after{content:"";background:linear-gradient(transparent 57%,#080815b8)}
+.tplPage .tplCard:hover img{transform:scale(1.045)}
+.tplPage .tplHero>span,.tplPage .tplHero>b{position:absolute;display:inline-flex;align-items:center;gap:5px;color:#fff;font-size:12px;line-height:1;padding:6px 9px;backdrop-filter:blur(10px);border-radius:6px;font-weight:500}
+.tplPage .tplHero>span{left:14px;top:14px;background:#7654dfda}
+.tplPage .tplHero>b{right:14px;bottom:27px;background:#08081188;font-variant-numeric:tabular-nums}
+.tplPage .rhythm{display:flex;height:5px;gap:3px;overflow:hidden}
+.tplPage .tplHero .rhythm{position:absolute;bottom:14px;left:15px;right:15px;height:4px;gap:2px}
+.tplPage .rhythm>span{border-radius:2px;background:#c4b6f7cc;min-width:1px}
+.tplPage .rhythm>span:nth-child(even){background:#9074e9}
+.tplPage .tplHero .rhythm>span{background:#f2ecffcc}
+.tplPage .tplHero .rhythm>span:nth-child(even){background:#ad94f6db}
+.tplPage .tplBody{padding:12px 16px 15px}
+.tplPage .tplBody strong{font-size:16px;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+.tplPage .tplBody p{margin:5px 0 16px;font-size:13px;line-height:1.7;min-height:3.4em;color:var(--muted);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere;text-wrap:balance}
+.tplPage .tplQuick{gap:2px}
+.tplPage .tplQuick .icon{width:27px;height:28px}
+.tplPage .tplQuick .icon svg,.tplPage .tplBody .hint svg{width:14px}
+.tplPage .tplBody .hint{gap:6px}
+.tplPage .tplBody .hint svg+svg{margin-left:8px}
+.tplPage .tplApply,.docPage .docHint button{color:var(--accent);gap:5px;padding:5px 0 5px 6px;font-size:13px}
+.tplPage .tplApply svg,.docPage .docHint button svg{transition:transform .2s}
+.tplPage .tplApply:hover svg,.docPage .docHint button:hover svg{transform:translateX(3px)}
+.tplPage .tplDrop{width:100%;display:flex;align-items:center;justify-content:center;gap:18px;border:1px dashed #ffffff30;padding:27px 18px;border-radius:14px;background:#ffffff03;text-align:left;font-size:14px;line-height:1.5;transition:background-color .2s,border-color .2s}
+.tplPage .tplDrop:hover,.tplPage .tplDrop.highlight{border-color:var(--accent);background:#a88cff0c}
+.tplPage .tplDrop svg{width:26px;height:26px;color:var(--accent);flex:none}
+.tplPage .tplDrop small{display:block;color:var(--muted);font-size:12px;margin-top:5px}
+.tplPage .tplFields{display:grid;grid-template-columns:2fr 1fr;gap:16px}
+.tplPage .tplCovers{display:flex;gap:7px;overflow-x:auto;padding-bottom:7px}
+.tplPage .tplCovers button{padding:0;overflow:hidden;border-radius:8px;border:2px solid transparent;width:90px;flex:none;height:56px}
+.tplPage .tplCovers button[aria-pressed=true],.tplPage .tplCovers button:hover{border-color:var(--accent)}
+.tplPage .tplCovers img{width:100%;height:100%;object-fit:cover}
+.tplPage .tplRefList{max-height:40vh;overflow-y:auto}
+.tplPage .tplRefList p{margin:8px 0}
+.tplPage .tplRefList span{overflow-wrap:anywhere}
+.tplPage .tplRef,.tplPage .tplVariant{display:flex;text-align:left;align-items:center;gap:13px;width:100%;padding:8px 10px;border:1px solid transparent;border-radius:9px}
+.tplPage .tplRef img{width:63px;height:38px;object-fit:cover;border-radius:6px}
+.tplPage .tplRef small{color:var(--muted);margin-left:auto;white-space:nowrap}
+.tplPage .tplRef svg,.tplPage .tplVariant svg{color:var(--muted);flex:none}
+.tplPage .tplRef[aria-pressed=true],.tplPage .tplVariant[aria-pressed=true]{border-color:#b599ff6e;background:#a88cff11}
+.tplPage .tplRef[aria-pressed=true] svg,.tplPage .tplVariant[aria-pressed=true] svg{color:var(--accent)}
+.tplPage .tplVariant{padding:16px;border-color:var(--line);justify-content:space-between}
+.tplPage .tplVariant>div{width:90%;overflow-wrap:anywhere}
+.tplPage .tplVariant p{margin:7px 0 10px}
+.docPage .docGrid{display:grid;grid-template-columns:minmax(245px,31%) minmax(0,1fr);gap:18px}
+.docPage .docList,.docPage .docReader{display:flex;flex-direction:column;min-height:clamp(350px,53vh,630px);min-width:0}
+.docPage .docList{padding:20px 15px;gap:16px}
+.docPage .docList>.between{padding:0 4px}
+.docPage .docRows{display:flex;flex-direction:column;gap:7px;max-height:clamp(285px,47vh,650px);overflow-y:auto}
+.docPage .docRows button{display:block;width:100%;flex:none;border:1px solid transparent;padding:15px 13px;text-align:left;border-radius:10px;min-width:0}
+.docPage .docRows button:hover{background:#ffffff07;border-color:#ffffff16}
+.docPage .docRows button[aria-pressed=true]{background:#a88aff12;border-color:#a88aff59}
+.docPage .docRows :is(b,p){display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.docPage .docRows button svg{color:var(--muted);flex:none}
+.docPage .docRows button[aria-pressed=true] svg,.docPage .docList strong svg{color:var(--accent)}
+.docPage .docRows b{font-weight:500;font-size:14px}
+.docPage .docRows p{margin:9px 0 0 26px;font-size:12px;line-height:1.5;color:var(--muted)}
+.docPage .docRows i{width:7px;height:7px;margin-left:auto;flex:none;border-radius:50%;background:#686877}
+.docPage .docRows .enabled{background:#74c9a7}
+.docPage .docReader{padding:23px 28px 28px}
+.docPage .docReader h2{margin:26px 0 10px;font-size:21px;overflow-wrap:anywhere}
+.docPage .docToggle{display:inline-flex;align-items:center;padding:4px 0;gap:9px;color:var(--muted);font-size:13px}
+.docPage .docToggle i{display:block;width:32px;height:18px;border-radius:12px;background:#52515e;transition:background .2s}
+.docPage .docToggle i:before{content:"";display:block;background:white;height:14px;width:14px;border-radius:50%;margin:2px;transition:transform .2s}
+.docPage .docToggle[aria-checked=true]{color:var(--text)}
+.docPage .docToggle[aria-checked=true] i{background:#9474f2}
+.docPage .docToggle[aria-checked=true] i:before{transform:translateX(14px)}
+.docPage .docContent{white-space:pre-wrap;overflow-wrap:anywhere;line-height:2;font-size:15px;max-height:clamp(265px,44vh,640px);overflow-y:auto;padding-top:18px;margin-top:22px;border-top:1px solid var(--line);color:#d6d5e0}
+.docPage .docHint{display:grid;grid-template-columns:1fr 1fr;gap:26px;padding:18px 24px}
+.docPage .docHint>div+div{border-left:1px solid var(--line);padding-left:26px}
+.docPage .docHint strong{line-height:28px;font-size:14px}
+.docPage .docHint p{margin:7px 0 0;color:var(--muted);line-height:1.85;font-size:13px}
+.docPage textarea{line-height:1.8;max-height:50vh;resize:vertical}
+@media(min-width:1300px){.tplPage .tplGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:890px){
+  .docPage .docGrid,.docPage .docHint{grid-template-columns:minmax(0,1fr)}
+  .docPage .docList{min-height:0}
+  .docPage .docRows{max-height:180px}
+  .docPage .docHint>div+div{border-left:0;padding-left:0}
+  .tplPage .tplFields{grid-template-columns:1fr}
+  .tplPage .tplTabs button{padding:8px}
+}

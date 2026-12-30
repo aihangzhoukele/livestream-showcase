@@ -1,0 +1,11 @@
+export type Ratio = '16:9'|'9:16'|'1:1'
+export type Asset = {id:string,name:string,kind:'video'|'image'|'audio',url:string,thumb:string,duration:number,width:number,height:number,hasAudio:boolean,tags:string[],description:string,transcript:string}
+export type Clip = {id:string,assetId:string,start:number,duration:number,caption:string}
+export type Template = {id:string,name:string,description:string,cover:string,durations:number[],transition:'cut'|'fade'|'dissolve',style:string}
+export type Doc = {id:string,title:string,body:string,enabled:boolean}
+export type Shot = {id:string,scene:string,size:string,angle:string,motion:string,duration:number,line:string,prompt:string}
+export type Plan = {title:string,summary:string,script:string,shots:Shot[]}
+export type CreativeInput = {mode:'director'|'drama', brief:string,style:string,duration:number,docs:Doc[]}
+export type EditInput = {brief:string,template:Template,assets:Asset[],docs:Doc[],shots?:Shot[]}
+export type Project = {name:string,ratio:Ratio,clips:Clip[],assets:Asset[],templates:Template[],docs:Doc[],templateId:string,brief:string,assetIds:string[],audioId:string,audioVolume:number,muted:boolean,showCaptions:boolean,transition:Template['transition'],plans:Partial<Record<CreativeInput['mode'],Plan>>,boards:Shot[],scene:{brief:string,style:string,images:string[]},directorBrief:string,dramaBrief:string}
+export type Settings={provider:'openai'|'bailian',baseUrl:string,textModel:string,imageModel:string,videoModel:string,hasKey:boolean}
