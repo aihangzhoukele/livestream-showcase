@@ -92,6 +92,11 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.7 ui-monospace,monos
     <span id="count" role="status"></span>
   </nav>
   <section class="grid" aria-label="工作台列表">
+      <button class="card" data-category="内容" data-key="inkdesk" type="button" data-guide="inkdesk" aria-haspopup="dialog">
+        <span class="top"><span class="icon violet"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-7M18 3l3 3-10 10-4 1 1-4Z M15 6l3 3"/></svg></span><span class="kind">本机服务</span></span>
+        <strong>墨屿写作工作台</strong><span class="description">查论文、找选题热点、写文献综述。让 AI 学习文风、润色文字，管理金句库和格式模板，导出 Word。</span>
+        <span class="action">启动指南<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M13 6l6 6-6 6"/></svg></span>
+      </button>
       <button class="card" data-category="内容" data-key="sound-isle" type="button" data-guide="sound-isle" aria-haspopup="dialog">
         <span class="top"><span class="icon jade"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13M9 9l12-2"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="18" cy="16" rx="3" ry="2.5"/></svg></span><span class="kind">本机服务</span></span>
         <strong>声屿 Studio 作曲工作台</strong><span class="description">按场景生成音乐、写歌词、调乐器音色，做歌曲查重，为漫剧配乐并导出 MP4。</span>
@@ -195,6 +200,16 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.7 ui-monospace,monos
   <button id="close" aria-label="关闭">×</button>
   <div id="content"></div>
 </dialog>
+    <template id="guide-inkdesk">
+      <h2 id="title">墨屿写作工作台</h2>
+      <p>准备 Node.js 24、npm 和 Git。在解压后的合集根目录运行以下命令。Mac 用户也可在项目目录双击「启动墨屿写作.command」。</p>
+      <div class="sample"><pre><code>cd projects/inkdesk
+npm ci --ignore-scripts --no-audit --no-fund --registry=https://registry.npmjs.org
+npm run build
+npm start</code></pre><button type="button" class="copy">复制命令</button></div>
+      <p>保持终端运行，打开 4387 端口。用示例稿体验排版、文献检索与版本回退。AI 生成需在「模型设置」中自行接入本机或云端模型。按 Ctrl+C 停止。</p>
+      <div class="links"><a class="start" href="http://127.0.0.1:4387/" target="_blank" rel="noopener noreferrer">打开已启动的工作台 ↗</a><a class="manual" href="https://github.com/aihangzhoukele/livestream-showcase/blob/main/projects/inkdesk/README.md" target="_blank" rel="noopener noreferrer">在线说明 ↗</a></div>
+    </template>
     <template id="guide-sound-isle">
       <h2 id="title">声屿 Studio 作曲工作台</h2>
       <p>准备 Node.js 22.16 或更高版本、npm 和 Git。导出漫剧视频还需要 FFmpeg 与 FFprobe。在解压的合集根目录运行以下命令，Mac 也可在项目文件夹双击「启动声屿.command」。</p>
